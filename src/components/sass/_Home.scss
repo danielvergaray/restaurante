@@ -1,0 +1,133 @@
+.hero {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../../assets/imagenes/restaurante-hero.jpg");
+
+  background-position: center center;
+  background-size: cover;
+  background-repeat: none;
+  height: 100vh;
+  position: relative;
+  transform: translateY(-95px);
+  color: white;
+  text-align: center;
+
+  .hero-texto {
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+  }
+}
+.nosotros {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  margin: 0 50px;
+  text-align: center;
+  margin-bottom: 60px;
+
+  .nosotros-texto {
+    margin: auto 150px;
+    text-align: justify;
+    font-size: 20px;
+
+    h2 {
+      padding-bottom: 10px;
+    }
+  }
+  .nosotros-imagen {
+    margin: 0 50px;
+    img {
+      width: 100%;
+    }
+  }
+}
+
+.ubicacion {
+  display: grid;
+  grid-template-columns: 60% 40%;
+  margin: 50px;
+  .ubicacion-texto {
+    margin: auto;
+    p {
+      font-size: 20px;
+      text-align: center;
+      padding-top: 5px;
+    }
+  }
+}
+.reserva {
+  position: relative;
+  background-position: center center;
+  background-size: cover;
+  background-repeat: none;
+  height: 420px;
+  .reserva-inicio {
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    position: absolute;
+    transform: translate(-50%, -50%);
+    p {
+      font-size: 30px;
+      color: white;
+      text-transform: uppercase;
+    }
+    button {
+      margin-top: 10px;
+      font-size: 20px;
+      background-color: transparent;
+      color: white;
+      border: 1px white solid;
+      padding: 10px;
+      &:hover {
+        background-color: white;
+        border: 1px white solid;
+        color: black;
+      }
+    }
+  }
+}
+
+/* MOBILE */
+@media (max-width: 846px) {
+  .hero {
+    transform: translateY(-75px);
+
+    .hero-texto {
+      h1 {
+        font-size: 50px;
+      }
+    }
+  }
+  .nosotros {
+    margin: 0 25px 35px;
+
+    .nosotros-texto {
+      margin: 0;
+      font-size: 14px;
+
+      p {
+        margin: 15px;
+        margin-left: 0;
+      }
+    }
+    .nosotros-imagen {
+      margin: 0;
+    }
+  }
+
+  .ubicacion {
+    grid-template-columns: 50% 50%;
+    .ubicacion-texto {
+      margin: auto 5px;
+      p {
+        text-align: left;
+      }
+    }
+  }
+  .reserva {
+    min-height: 420px;
+    height: max-content;
+  }
+}

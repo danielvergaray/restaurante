@@ -1,0 +1,59 @@
+.navbar-container {
+  background-color: transparent;
+  padding: 0px 50px;
+  display: grid;
+  grid-template-columns: 20% 60% 20%;
+  position: relative;
+  transform: translateY(10px);
+  z-index: 2000;
+  .logo-restaurante {
+    img {
+      width: 70px;
+      cursor: pointer;
+    }
+  }
+  .navbar-menu {
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+    height: 35px;
+    a {
+      font-size: 17px;
+      text-decoration: none;
+      color: white;
+      padding: 5px;
+
+      &:hover {
+        border-bottom: 2px solid white;
+      }
+    }
+  }
+  .navbar-idioma {
+    display: flex;
+    margin: auto;
+    color: white;
+    height: 20px;
+    p {
+      margin: 0 5px;
+      cursor: pointer;
+
+      &:hover {
+        border-bottom: 2px solid white;
+      }
+    }
+    .opcionActiva {
+      border-bottom: 2px solid white;
+    }
+  }
+}
+
+@media (max-width: 846px) {
+  .navbar-container {
+    padding: 0 25px;
+    .navbar-menu {
+      margin: auto 0;
+      width: 100%;
+    }
+  }
+}

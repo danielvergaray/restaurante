@@ -1,0 +1,92 @@
+.sistemaReservas {
+  .sistemaReservas-fechas {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+    height: 30px;
+    p {
+      padding: 5px;
+      margin: 0 5px;
+      color: white;
+      cursor: pointer;
+
+      &:hover {
+        border-bottom: 2px solid white;
+      }
+    }
+    .opcionActiva {
+      border-bottom: 2px solid white;
+    }
+  }
+  .horas {
+    width: 50%;
+    margin: auto;
+  }
+  .sistemaReservas-datosContainer {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    margin-top: 20px;
+
+    p {
+      font-size: 20px;
+      padding-bottom: 10px;
+    }
+    h3 {
+      padding-bottom: 10px;
+    }
+    .sistemaReservas-datos {
+      text-align: start;
+
+      width: 100%;
+
+      form {
+        padding: 5px 0;
+        display: grid;
+        grid-template-columns: 30% 70%;
+        label {
+          margin-right: 5px;
+          width: 60px;
+        }
+        input {
+          width: 80%;
+        }
+      }
+    }
+    .sistemaReservas-citaReservada {
+      width: 60%;
+      margin: auto;
+      p {
+        font-size: 15px;
+        text-align: left;
+        text-transform: capitalize;
+      }
+    }
+  }
+}
+
+@media (max-width: 846px) {
+  .sistemaReservas {
+    .sistemaReservas-fechas {
+      flex-wrap: wrap;
+      height: max-content;
+      padding: 15px 0;
+      p {
+        font-size: 14px;
+      }
+    }
+    .horas {
+      width: 100%;
+    }
+    .sistemaReservas-datosContainer {
+      display: flex;
+      flex-direction: column;
+
+      .sistemaReservas-citaReservada {
+        width: 80%;
+        text-align: left;
+        margin: 0;
+        padding-top: 5px;
+      }
+    }
+  }
+}
